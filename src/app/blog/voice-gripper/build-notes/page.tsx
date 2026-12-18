@@ -105,7 +105,7 @@ export default function BuildNotes() {
             { id: "calibration", label: "Assembly & calibration" },
             { id: "objects", label: "Test objects" },
             { id: "validation", label: "Build checklist" },
-            { id: "downloads", label: "Downloads" },
+            { id: "references", label: "Related resources" },
           ]}
         />
         <article className="article-body">
@@ -248,7 +248,7 @@ export default function BuildNotes() {
           <section id="software">
             <h2>The missing hardware adapter</h2>
             <p>
-              The downloadable Python controller currently commands MuJoCo
+              The Python controller in the source browser currently commands MuJoCo
               actuators. It does not drive an Arduino. A physical implementation
               needs a small, tested USB-serial adapter and matching Uno
               firmware.
@@ -451,37 +451,12 @@ export default function BuildNotes() {
               separate design.
             </p>
           </section>
-          <section id="downloads">
-            <h2>Keep the reference with the build</h2>
-            <div className="download-list">
-              <a href={`${asset}/build-reference.md`} download>
-                <span>
-                  Parts, wiring, and build notes
-                  <small>
-                    Downloadable reference with the same validation boundaries
-                  </small>
-                </span>
-                <span className="file-type">MD ↓</span>
-              </a>
-              <a href={`${asset}/wiring.svg`} download>
-                <span>
-                  Low-voltage connection diagram
-                  <small>
-                    Vector drawing; connection reference, not a harness
-                    blueprint
-                  </small>
-                </span>
-                <span className="file-type">SVG ↓</span>
-              </a>
-              <a href={`${asset}/source.zip`} download>
-                <span>
-                  Simulation source bundle
-                  <small>
-                    Includes all six object scenes and the experiment runner
-                  </small>
-                </span>
-                <span className="file-type">ZIP ↓</span>
-              </a>
+          <section id="references">
+            <h2>Related resources</h2>
+            <div className="resource-list">
+              <Link href="#parts"><span>Parts and mechanism<small>Candidate components and their roles in the build</small></span><span className="file-type">Read parts →</span></Link>
+              <Link href="#wiring"><span>Low-voltage connection diagram<small>View the complete connection reference on this page</small></span><span className="file-type">View diagram →</span></Link>
+              <Link href="/blog/voice-gripper/source"><span>Simulation source<small>Read the controller, six object scenes, and experiment runner</small></span><span className="file-type">Browse source →</span></Link>
             </div>
             <h3>Manufacturer references</h3>
             <ul className="references">
