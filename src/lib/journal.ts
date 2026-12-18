@@ -60,7 +60,7 @@ export type JournalPost = {
   image?: { src: string; alt: string; width: number; height: number };
 };
 
-export const journalPosts = [
+const gripperPosts = [
   {
     slug: "voice-gripper",
     href: "/blog/voice-gripper",
@@ -93,10 +93,45 @@ export const journalPosts = [
   },
 ] as const satisfies readonly JournalPost[];
 
+const projectPosts = [
+  {
+    slug: "distill", href: "/blog/distill", title: "Distill: learning the tasks I repeat.",
+    series: "local-ai", kind: "Project report", date: "2026-12-18", dateLabel: "18 December 2026",
+    excerpt: "From captured API requests to a local LoRA adapter: collecting examples, evaluating on held-out inputs, and deciding when to use the result.",
+    lead: "A local proxy that turns repeated cloud-model tasks into training examples for a smaller model on Apple Silicon. The useful question is whether that model can do one task reliably.",
+    image: { src: "/work/distill-demo.png", alt: "Distill repository illustration of a synthetic capture with a redacted secret", width: 1600, height: 1000 },
+  },
+  {
+    slug: "shieldprompt", href: "/blog/shieldprompt", title: "ShieldPrompt: mask, send, restore.",
+    series: "open-source", kind: "Engineering note", date: "2026-12-18", dateLabel: "18 December 2026",
+    excerpt: "Keeping sensitive values local while an LLM works with placeholders. A look at detection, the in-memory vault, and where masking must happen.",
+    lead: "A Python library for detecting sensitive text, replacing it with stable placeholders, and restoring those values locally after a response.",
+    image: { src: "/work/shieldprompt-demo.png", alt: "ShieldPrompt synthetic email masking and restoration example", width: 1600, height: 1000 },
+  },
+  {
+    slug: "facematch", href: "/blog/facematch", title: "Facematch: faces inside documents.",
+    series: "ml-systems", kind: "Project report", date: "2026-12-18", dateLabel: "18 December 2026",
+    excerpt: "A production face-matching pipeline at a fintech startup, working across Aadhaar, PAN, voter ID, and application forms with small or degraded photographs.",
+    lead: "Identity documents rarely arrive as clean portraits. Facematch extracts faces from document images and compares their embeddings, with rotation handling and quality checks before matching.",
+    image: { src: "/work/facematch-source.png", alt: "Facematch public FaceAnalyzer source on GitHub", width: 1280, height: 800 },
+  },
+  {
+    slug: "bitwiser-1q1", href: "/blog/bitwiser-1q1", title: "BitWiser-1q1: how small can a model go?",
+    series: "local-ai", kind: "Project report", date: "2026-12-18", dateLabel: "18 December 2026",
+    excerpt: "A local workbench for calibrated GGUF quantization and side-by-side inference. Smaller weights are useful only if the resulting model still does the job.",
+    lead: "BitWiser brings model discovery, importance-matrix calibration, quantization, and comparison into one local application built around llama.cpp.",
+    image: { src: "/work/bitwiser-3.png", alt: "BitWiser side-by-side playground comparing Q4_K_M and IQ1_S model outputs", width: 2940, height: 1664 },
+  },
+] as const satisfies readonly JournalPost[];
+
+// Build notes belong to the gripper project, rather than a second experiment listing.
+export const journalPosts = [...projectPosts, gripperPosts[0]];
+const allPosts = [...journalPosts, gripperPosts[1]];
+
 export function seriesFor(slug: SeriesSlug) {
   return journalSeries.find((series) => series.slug === slug)!;
 }
 
-export function postFor(slug: (typeof journalPosts)[number]["slug"]) {
-  return journalPosts.find((post) => post.slug === slug)!;
+export function postFor(slug: (typeof allPosts)[number]["slug"]) {
+  return allPosts.find((post) => post.slug === slug)!;
 }

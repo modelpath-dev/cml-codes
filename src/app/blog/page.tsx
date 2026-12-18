@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import Image from "@/components/journal/ThemedImage";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import PostRow from "@/components/journal/PostRow";
@@ -43,7 +43,7 @@ export default function BlogPage() {
             className="featured-image"
             aria-label={`Read ${featured.title}`}
           >
-            <Image {...featured.image} priority />
+            <Image {...featured.image} priority sizes="(max-width: 900px) 100vw, 600px" />
           </Link>
           <div className="featured-copy">
             <div className="post-meta">
@@ -58,7 +58,7 @@ export default function BlogPage() {
             </h2>
             <p>{featured.excerpt}</p>
             <Link className="text-link" href={featured.href}>
-              Read the experiment <ArrowRight size={16} aria-hidden />
+              Read the article <ArrowRight size={16} aria-hidden />
             </Link>
           </div>
         </article>
@@ -90,7 +90,7 @@ export default function BlogPage() {
                   <p>{series.description}</p>
                 </div>
                 <span>
-                  {count ? `${count} posts` : "No posts yet"}
+                  {count ? `${count} ${count === 1 ? "post" : "posts"}` : "No posts yet"}
                   <ArrowUpRight size={16} aria-hidden />
                 </span>
               </Link>

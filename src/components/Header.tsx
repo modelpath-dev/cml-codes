@@ -18,7 +18,7 @@ export default function Header() {
       <div className="min-w-0">
         <h1 className="text-3xl font-semibold tracking-tight md:text-[2rem]">{profile.name}</h1>
         <p className="mt-2 max-w-md font-mono text-sm leading-relaxed text-muted">
-          {profile.role}, {profile.tagline.charAt(0).toLowerCase() + profile.tagline.slice(1)}
+          {profile.tagline}
         </p>
         <p className="mt-1 inline-flex items-center gap-1 font-mono text-xs text-muted">
           <MapPin className="h-3 w-3" aria-hidden />
