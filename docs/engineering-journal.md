@@ -111,3 +111,13 @@ Cards now have stronger theme-aware outlines, a subtle contrasting surface, a ma
 
 - [Compact cards, dark](screenshots/compact-cards-dark.png)
 - [Compact cards, light](screenshots/compact-cards-light.png)
+
+## Resources readable on the website
+
+The experiment's ZIP, JSON, CSV, and Markdown download controls now link to internal reading pages. A source browser presents 26 text files from the original simulation archive; a results page presents all 30 trials, experiment settings, and expandable hold/release measurements. The hardware reference links to the existing build guide, where parts and wiring remain readable inline. Original public assets remain available for compatibility; this change removes download controls, not public access to the files.
+
+The source snapshot matches the archive byte-for-byte. The production build and TypeScript pass with 45 generated pages. All 26 source routes return the expected file and HTTP 200; an unknown source route returns 404. Browser checks confirm 30 summary rows and 30 trial disclosures, recorded maximum heights match the original JSON, and a disclosure opens correctly. Source and results pages have no horizontal page overflow at 320 px; wide code and tables scroll within their containers. Resource links have no download attributes.
+
+- [Internal resource links, dark](screenshots/inline-resources-dark.png)
+- [Source browser, light](screenshots/inline-source-light.png)
+- [Trial summary, dark](screenshots/inline-results-dark.png)
