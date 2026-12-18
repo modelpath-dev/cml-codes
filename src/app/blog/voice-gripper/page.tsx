@@ -385,8 +385,10 @@ export default function GripperArticle() {
           <section id="reproduce">
             <h2>Run the same experiment</h2>
             <p>
-              Download and extract the source archive. On macOS, with Python
-              3.12, <code>uv</code>, and <code>ffmpeg</code> installed:
+              The <Link href="/blog/voice-gripper/source">source browser</Link> contains
+              the controller, all six scenes, and the locked dependencies. Save
+              the files under the paths shown there in a <code>voice-gripper</code>
+              folder. On macOS, with Python 3.12, <code>uv</code>, and <code>ffmpeg</code> installed:
             </p>
             <pre>
               <code>{`cd voice-gripper
@@ -419,46 +421,23 @@ uv pip sync --python .venv/bin/python requirements.lock
           </section>
           <section id="files">
             <h2>Source, data, and references</h2>
-            <div className="download-list">
-              <a href={`${asset}/source.zip`} download>
-                <span>
-                  Reproducible simulation
-                  <small>
-                    Python source, scene XML, locked dependencies, and
-                    recordings
-                  </small>
-                </span>
-                <span className="file-type">ZIP ↓</span>
-              </a>
-              <a href={`${asset}/shape-results.json`} download>
-                <span>
-                  All 30 trial results
-                  <small>
-                    Settings, hold criterion, placement offsets, and release
-                    outcomes
-                  </small>
-                </span>
-                <span className="file-type">JSON ↓</span>
-              </a>
-              <a href={`${asset}/shape-results.csv`} download>
-                <span>
-                  Trial summary for analysis
-                  <small>
-                    One row per placement, with heights and hold outcomes
-                  </small>
-                </span>
-                <span className="file-type">CSV ↓</span>
-              </a>
-              <a href={`${asset}/build-reference.md`} download>
-                <span>
-                  Hardware build reference
-                  <small>
-                    Candidate design; physical calibration and validation are
-                    pending
-                  </small>
-                </span>
-                <span className="file-type">MD ↓</span>
-              </a>
+            <div className="resource-list">
+              <Link href="/blog/voice-gripper/source">
+                <span>Reproducible simulation<small>Read the Python source, scene XML, dependencies, and test logs</small></span>
+                <span className="file-type">Browse source →</span>
+              </Link>
+              <Link href="/blog/voice-gripper/results#measurements">
+                <span>All 30 trial results<small>Settings, hold criterion, placement offsets, and release outcomes</small></span>
+                <span className="file-type">View results →</span>
+              </Link>
+              <Link href="/blog/voice-gripper/results#summary">
+                <span>Trial summary for analysis<small>One row per placement, with heights and hold outcomes</small></span>
+                <span className="file-type">View table →</span>
+              </Link>
+              <Link href="/blog/voice-gripper/build-notes">
+                <span>Hardware build reference<small>Candidate design; physical calibration and validation are pending</small></span>
+                <span className="file-type">Read guide →</span>
+              </Link>
             </div>
             <ol className="references">
               <li>
