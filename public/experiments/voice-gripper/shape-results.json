@@ -1,0 +1,951 @@
+{
+  "engine": "MuJoCo 4.2.0",
+  "settings": {
+    "mass_g": 10,
+    "nominal_width_mm": 20,
+    "pad_friction": 0.8,
+    "jaw_torque_cap_Nm": 0.008,
+    "lift_target_mm": 60,
+    "timestep_s": 0.002
+  },
+  "phases_s": {
+    "Close": 1.7,
+    "Lift": 3.2,
+    "Hold": 2.0,
+    "Release": 1.4
+  },
+  "hold_criterion": "At EVERY 2 ms step in the 2 s hold: COM rise >35 mm, within 10 mm of fixture rise, both pads in contact.",
+  "note": "Simulation only; five deterministic placements, not a statistical success probability. Equal mass and nominal width, not equal volume or density. Shape orientation is fixed. No perception or shape-specific controller tuning.",
+  "trials": [
+    {
+      "shape": "cube",
+      "offset_mm": [
+        0.0,
+        0.0
+      ],
+      "held_entire_2s": true,
+      "max_rise_mm": 57.05837748707739,
+      "minimum_hold_rise_mm": 54.69838233709704,
+      "end_hold": {
+        "time": 7.15,
+        "shape": "cube",
+        "block_height_m": 0.054698382337097035,
+        "fixture_height_m": 0.05917595999999957,
+        "pad_contact_force_N": 0.167520640397841,
+        "pads_touching": 2,
+        "jaw_angle_deg": 9.486216167383699,
+        "held": true
+      },
+      "end_release": {
+        "time": 8.55,
+        "shape": "cube",
+        "block_height_m": 2.0314567852550147e-07,
+        "fixture_height_m": 0.05924135999997438,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": 7.723028067433734e-10,
+        "held": false
+      },
+      "released_to_table": true
+    },
+    {
+      "shape": "cube",
+      "offset_mm": [
+        1.0,
+        0.0
+      ],
+      "held_entire_2s": true,
+      "max_rise_mm": 57.058377823386174,
+      "minimum_hold_rise_mm": 54.69838267340625,
+      "end_hold": {
+        "time": 7.15,
+        "shape": "cube",
+        "block_height_m": 0.05469838267340625,
+        "fixture_height_m": 0.05917595999999957,
+        "pad_contact_force_N": 0.1675206403978565,
+        "pads_touching": 2,
+        "jaw_angle_deg": 9.486216167384715,
+        "held": true
+      },
+      "end_release": {
+        "time": 8.55,
+        "shape": "cube",
+        "block_height_m": 2.0314567851856258e-07,
+        "fixture_height_m": 0.05924135999997438,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": 7.723028079643637e-10,
+        "held": false
+      },
+      "released_to_table": true
+    },
+    {
+      "shape": "cube",
+      "offset_mm": [
+        -1.0,
+        0.0
+      ],
+      "held_entire_2s": true,
+      "max_rise_mm": 57.058377633013286,
+      "minimum_hold_rise_mm": 54.698382483031885,
+      "end_hold": {
+        "time": 7.15,
+        "shape": "cube",
+        "block_height_m": 0.05469838248303188,
+        "fixture_height_m": 0.05917595999999957,
+        "pad_contact_force_N": 0.16752064039781628,
+        "pads_touching": 2,
+        "jaw_angle_deg": 9.486216167381858,
+        "held": true
+      },
+      "end_release": {
+        "time": 8.55,
+        "shape": "cube",
+        "block_height_m": 2.0314567849948062e-07,
+        "fixture_height_m": 0.05924135999997438,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": 7.720290762047496e-10,
+        "held": false
+      },
+      "released_to_table": true
+    },
+    {
+      "shape": "cube",
+      "offset_mm": [
+        0.0,
+        1.0
+      ],
+      "held_entire_2s": true,
+      "max_rise_mm": 57.05837748707744,
+      "minimum_hold_rise_mm": 54.69838233709705,
+      "end_hold": {
+        "time": 7.15,
+        "shape": "cube",
+        "block_height_m": 0.05469838233709705,
+        "fixture_height_m": 0.05917595999999957,
+        "pad_contact_force_N": 0.16752064039784187,
+        "pads_touching": 2,
+        "jaw_angle_deg": 9.486216167383702,
+        "held": true
+      },
+      "end_release": {
+        "time": 8.55,
+        "shape": "cube",
+        "block_height_m": 2.0314567852203202e-07,
+        "fixture_height_m": 0.05924135999997438,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": 7.722926231124161e-10,
+        "held": false
+      },
+      "released_to_table": true
+    },
+    {
+      "shape": "cube",
+      "offset_mm": [
+        0.0,
+        -1.0
+      ],
+      "held_entire_2s": true,
+      "max_rise_mm": 57.058377487077465,
+      "minimum_hold_rise_mm": 54.69838233709714,
+      "end_hold": {
+        "time": 7.15,
+        "shape": "cube",
+        "block_height_m": 0.05469838233709714,
+        "fixture_height_m": 0.05917595999999957,
+        "pad_contact_force_N": 0.1675206403978409,
+        "pads_touching": 2,
+        "jaw_angle_deg": 9.486216167383693,
+        "held": true
+      },
+      "end_release": {
+        "time": 8.55,
+        "shape": "cube",
+        "block_height_m": 2.0314567850121534e-07,
+        "fixture_height_m": 0.05924135999997438,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": 7.715882347882285e-10,
+        "held": false
+      },
+      "released_to_table": true
+    },
+    {
+      "shape": "sphere",
+      "offset_mm": [
+        0.0,
+        0.0
+      ],
+      "held_entire_2s": true,
+      "max_rise_mm": 57.48044049420378,
+      "minimum_hold_rise_mm": 55.04598093216596,
+      "end_hold": {
+        "time": 7.15,
+        "shape": "sphere",
+        "block_height_m": 0.055045980932165964,
+        "fixture_height_m": 0.05917596036176095,
+        "pad_contact_force_N": 0.184058812458887,
+        "pads_touching": 2,
+        "jaw_angle_deg": 9.865211830401835,
+        "held": true
+      },
+      "end_release": {
+        "time": 8.55,
+        "shape": "sphere",
+        "block_height_m": 1.1161544356472208e-07,
+        "fixture_height_m": 0.05924135999997517,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": 7.558270885210279e-10,
+        "held": false
+      },
+      "released_to_table": true
+    },
+    {
+      "shape": "sphere",
+      "offset_mm": [
+        1.0,
+        0.0
+      ],
+      "held_entire_2s": true,
+      "max_rise_mm": 57.48043972620387,
+      "minimum_hold_rise_mm": 55.045980032377926,
+      "end_hold": {
+        "time": 7.15,
+        "shape": "sphere",
+        "block_height_m": 0.05504598003237793,
+        "fixture_height_m": 0.05917596036176094,
+        "pad_contact_force_N": 0.18405880865701174,
+        "pads_touching": 2,
+        "jaw_angle_deg": 9.865211606627875,
+        "held": true
+      },
+      "end_release": {
+        "time": 8.55,
+        "shape": "sphere",
+        "block_height_m": 1.1161544356298736e-07,
+        "fixture_height_m": 0.05924135999997517,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": 7.558444902034589e-10,
+        "held": false
+      },
+      "released_to_table": true
+    },
+    {
+      "shape": "sphere",
+      "offset_mm": [
+        -1.0,
+        0.0
+      ],
+      "held_entire_2s": true,
+      "max_rise_mm": 57.48043979561022,
+      "minimum_hold_rise_mm": 55.04598011369434,
+      "end_hold": {
+        "time": 7.15,
+        "shape": "sphere",
+        "block_height_m": 0.05504598011369434,
+        "fixture_height_m": 0.05917596036176094,
+        "pad_contact_force_N": 0.1840588090005993,
+        "pads_touching": 2,
+        "jaw_angle_deg": 9.865211626850968,
+        "held": true
+      },
+      "end_release": {
+        "time": 8.55,
+        "shape": "sphere",
+        "block_height_m": 1.1161544356472208e-07,
+        "fixture_height_m": 0.05924135999997517,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": 7.558270874286451e-10,
+        "held": false
+      },
+      "released_to_table": true
+    },
+    {
+      "shape": "sphere",
+      "offset_mm": [
+        0.0,
+        1.0
+      ],
+      "held_entire_2s": true,
+      "max_rise_mm": 57.48044049420377,
+      "minimum_hold_rise_mm": 55.04598093216591,
+      "end_hold": {
+        "time": 7.15,
+        "shape": "sphere",
+        "block_height_m": 0.05504598093216591,
+        "fixture_height_m": 0.05917596036176095,
+        "pad_contact_force_N": 0.18405881245888675,
+        "pads_touching": 2,
+        "jaw_angle_deg": 9.86521183040182,
+        "held": true
+      },
+      "end_release": {
+        "time": 8.55,
+        "shape": "sphere",
+        "block_height_m": 1.1161544356298736e-07,
+        "fixture_height_m": 0.05924135999997517,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": 7.558444936795294e-10,
+        "held": false
+      },
+      "released_to_table": true
+    },
+    {
+      "shape": "sphere",
+      "offset_mm": [
+        0.0,
+        -1.0
+      ],
+      "held_entire_2s": true,
+      "max_rise_mm": 57.480440494203755,
+      "minimum_hold_rise_mm": 55.04598093216591,
+      "end_hold": {
+        "time": 7.15,
+        "shape": "sphere",
+        "block_height_m": 0.05504598093216591,
+        "fixture_height_m": 0.05917596036176095,
+        "pad_contact_force_N": 0.18405881245888672,
+        "pads_touching": 2,
+        "jaw_angle_deg": 9.86521183040182,
+        "held": true
+      },
+      "end_release": {
+        "time": 8.55,
+        "shape": "sphere",
+        "block_height_m": 1.1161544356472208e-07,
+        "fixture_height_m": 0.05924135999997517,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": 7.558270885208558e-10,
+        "held": false
+      },
+      "released_to_table": true
+    },
+    {
+      "shape": "cylinder",
+      "offset_mm": [
+        0.0,
+        0.0
+      ],
+      "held_entire_2s": false,
+      "max_rise_mm": 24.599889892602317,
+      "minimum_hold_rise_mm": -0.0175139144551386,
+      "end_hold": {
+        "time": 7.15,
+        "shape": "cylinder",
+        "block_height_m": -1.751391445513513e-05,
+        "fixture_height_m": 0.05924135999999977,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": 23.50839653312381,
+        "held": false
+      },
+      "end_release": {
+        "time": 8.55,
+        "shape": "cylinder",
+        "block_height_m": -1.75139144551386e-05,
+        "fixture_height_m": 0.05924135999997756,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": -8.502987775236824e-11,
+        "held": false
+      },
+      "released_to_table": true
+    },
+    {
+      "shape": "cylinder",
+      "offset_mm": [
+        1.0,
+        0.0
+      ],
+      "held_entire_2s": false,
+      "max_rise_mm": 12.528796698233222,
+      "minimum_hold_rise_mm": 0.00019371044660335124,
+      "end_hold": {
+        "time": 7.15,
+        "shape": "cylinder",
+        "block_height_m": 1.937104466224332e-07,
+        "fixture_height_m": 0.05924135999999977,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": 23.508396533123886,
+        "held": false
+      },
+      "end_release": {
+        "time": 8.55,
+        "shape": "cylinder",
+        "block_height_m": 1.9371044662069847e-07,
+        "fixture_height_m": 0.05924135999997756,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": -8.502987770204407e-11,
+        "held": false
+      },
+      "released_to_table": true
+    },
+    {
+      "shape": "cylinder",
+      "offset_mm": [
+        -1.0,
+        0.0
+      ],
+      "held_entire_2s": false,
+      "max_rise_mm": 10.428674124438682,
+      "minimum_hold_rise_mm": 0.00019371044661896375,
+      "end_hold": {
+        "time": 7.15,
+        "shape": "cylinder",
+        "block_height_m": 1.9371044663284154e-07,
+        "fixture_height_m": 0.05924135999999977,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": 23.50839653312401,
+        "held": false
+      },
+      "end_release": {
+        "time": 8.55,
+        "shape": "cylinder",
+        "block_height_m": 1.9371044662590264e-07,
+        "fixture_height_m": 0.05924135999997756,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": -8.502987775237465e-11,
+        "held": false
+      },
+      "released_to_table": true
+    },
+    {
+      "shape": "cylinder",
+      "offset_mm": [
+        0.0,
+        1.0
+      ],
+      "held_entire_2s": false,
+      "max_rise_mm": 12.483801389111932,
+      "minimum_hold_rise_mm": 0.00019371044662069847,
+      "end_hold": {
+        "time": 7.15,
+        "shape": "cylinder",
+        "block_height_m": 1.9371044663284154e-07,
+        "fixture_height_m": 0.059241359999999764,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": 23.508396533117576,
+        "held": false
+      },
+      "end_release": {
+        "time": 8.55,
+        "shape": "cylinder",
+        "block_height_m": 1.9371044663631098e-07,
+        "fixture_height_m": 0.05924135999997756,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": -8.502986659552593e-11,
+        "held": false
+      },
+      "released_to_table": true
+    },
+    {
+      "shape": "cylinder",
+      "offset_mm": [
+        0.0,
+        -1.0
+      ],
+      "held_entire_2s": false,
+      "max_rise_mm": 12.483791193337003,
+      "minimum_hold_rise_mm": 0.0001937104465998818,
+      "end_hold": {
+        "time": 7.15,
+        "shape": "cylinder",
+        "block_height_m": 1.9371044661896375e-07,
+        "fixture_height_m": 0.05924135999999977,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": 23.508396533123975,
+        "held": false
+      },
+      "end_release": {
+        "time": 8.55,
+        "shape": "cylinder",
+        "block_height_m": 1.9371044661375958e-07,
+        "fixture_height_m": 0.05924135999997756,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": -8.502987775238329e-11,
+        "held": false
+      },
+      "released_to_table": true
+    },
+    {
+      "shape": "capsule",
+      "offset_mm": [
+        0.0,
+        0.0
+      ],
+      "held_entire_2s": true,
+      "max_rise_mm": 58.49796856250991,
+      "minimum_hold_rise_mm": 57.43500587340881,
+      "end_hold": {
+        "time": 7.15,
+        "shape": "capsule",
+        "block_height_m": 0.057435005873408815,
+        "fixture_height_m": 0.05917596009163203,
+        "pad_contact_force_N": 0.19492782558465999,
+        "pads_touching": 2,
+        "jaw_angle_deg": 10.50822754303182,
+        "held": true
+      },
+      "end_release": {
+        "time": 8.55,
+        "shape": "capsule",
+        "block_height_m": 1.737076751277128e-07,
+        "fixture_height_m": 0.059241359999975075,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": 7.578936469835929e-10,
+        "held": false
+      },
+      "released_to_table": true
+    },
+    {
+      "shape": "capsule",
+      "offset_mm": [
+        1.0,
+        0.0
+      ],
+      "held_entire_2s": true,
+      "max_rise_mm": 58.49796829654445,
+      "minimum_hold_rise_mm": 57.43500558299626,
+      "end_hold": {
+        "time": 7.15,
+        "shape": "capsule",
+        "block_height_m": 0.05743500558299626,
+        "fixture_height_m": 0.059175960091632035,
+        "pad_contact_force_N": 0.19492782422043636,
+        "pads_touching": 2,
+        "jaw_angle_deg": 10.50822746154499,
+        "held": true
+      },
+      "end_release": {
+        "time": 8.55,
+        "shape": "capsule",
+        "block_height_m": 1.737076733773768e-07,
+        "fixture_height_m": 0.05924135999997505,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": 7.583985281297028e-10,
+        "held": false
+      },
+      "released_to_table": true
+    },
+    {
+      "shape": "capsule",
+      "offset_mm": [
+        -1.0,
+        0.0
+      ],
+      "held_entire_2s": true,
+      "max_rise_mm": 58.497967246345425,
+      "minimum_hold_rise_mm": 57.43500443626562,
+      "end_hold": {
+        "time": 7.15,
+        "shape": "capsule",
+        "block_height_m": 0.05743500443626562,
+        "fixture_height_m": 0.05917596009163203,
+        "pad_contact_force_N": 0.1949278188336306,
+        "pads_touching": 2,
+        "jaw_angle_deg": 10.508227139783996,
+        "held": true
+      },
+      "end_release": {
+        "time": 8.55,
+        "shape": "capsule",
+        "block_height_m": 1.7370767337564208e-07,
+        "fixture_height_m": 0.05924135999997505,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": 7.583985281297082e-10,
+        "held": false
+      },
+      "released_to_table": true
+    },
+    {
+      "shape": "capsule",
+      "offset_mm": [
+        0.0,
+        1.0
+      ],
+      "held_entire_2s": true,
+      "max_rise_mm": 58.49796856250991,
+      "minimum_hold_rise_mm": 57.43500587340876,
+      "end_hold": {
+        "time": 7.15,
+        "shape": "capsule",
+        "block_height_m": 0.05743500587340876,
+        "fixture_height_m": 0.05917596009163203,
+        "pad_contact_force_N": 0.19492782558466015,
+        "pads_touching": 2,
+        "jaw_angle_deg": 10.508227543031804,
+        "held": true
+      },
+      "end_release": {
+        "time": 8.55,
+        "shape": "capsule",
+        "block_height_m": 1.7370767527516429e-07,
+        "fixture_height_m": 0.05924135999997516,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": 7.56390928305533e-10,
+        "held": false
+      },
+      "released_to_table": true
+    },
+    {
+      "shape": "capsule",
+      "offset_mm": [
+        0.0,
+        -1.0
+      ],
+      "held_entire_2s": true,
+      "max_rise_mm": 58.49796856250987,
+      "minimum_hold_rise_mm": 57.435005873408706,
+      "end_hold": {
+        "time": 7.15,
+        "shape": "capsule",
+        "block_height_m": 0.057435005873408704,
+        "fixture_height_m": 0.05917596009163203,
+        "pad_contact_force_N": 0.19492782558466043,
+        "pads_touching": 2,
+        "jaw_angle_deg": 10.508227543031781,
+        "held": true
+      },
+      "end_release": {
+        "time": 8.55,
+        "shape": "capsule",
+        "block_height_m": 1.7370767337564208e-07,
+        "fixture_height_m": 0.05924135999997505,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": 7.583912316370598e-10,
+        "held": false
+      },
+      "released_to_table": true
+    },
+    {
+      "shape": "wedge",
+      "offset_mm": [
+        0.0,
+        0.0
+      ],
+      "held_entire_2s": false,
+      "max_rise_mm": 3.4000188187078275,
+      "minimum_hold_rise_mm": 0.00019977482524149992,
+      "end_hold": {
+        "time": 7.15,
+        "shape": "wedge",
+        "block_height_m": 1.9977482770047045e-07,
+        "fixture_height_m": 0.05924135999999977,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": 23.508396533123946,
+        "held": false
+      },
+      "end_release": {
+        "time": 8.55,
+        "shape": "wedge",
+        "block_height_m": 1.997748269354574e-07,
+        "fixture_height_m": 0.05924135999997756,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": -8.502987775238329e-11,
+        "held": false
+      },
+      "released_to_table": true
+    },
+    {
+      "shape": "wedge",
+      "offset_mm": [
+        1.0,
+        0.0
+      ],
+      "held_entire_2s": false,
+      "max_rise_mm": 3.2787799901519743,
+      "minimum_hold_rise_mm": 0.00019977482524583673,
+      "end_hold": {
+        "time": 7.15,
+        "shape": "wedge",
+        "block_height_m": 1.9977482563354743e-07,
+        "fixture_height_m": 0.05924135999999977,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": 23.508396533123932,
+        "held": false
+      },
+      "end_release": {
+        "time": 8.55,
+        "shape": "wedge",
+        "block_height_m": 1.9977482621728188e-07,
+        "fixture_height_m": 0.05924135999997756,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": -8.502987775237465e-11,
+        "held": false
+      },
+      "released_to_table": true
+    },
+    {
+      "shape": "wedge",
+      "offset_mm": [
+        -1.0,
+        0.0
+      ],
+      "held_entire_2s": false,
+      "max_rise_mm": 3.22509708750121,
+      "minimum_hold_rise_mm": 0.00019977482518685613,
+      "end_hold": {
+        "time": 7.15,
+        "shape": "wedge",
+        "block_height_m": 1.9977482567604815e-07,
+        "fixture_height_m": 0.05924135999999977,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": 23.50839653312385,
+        "held": false
+      },
+      "end_release": {
+        "time": 8.55,
+        "shape": "wedge",
+        "block_height_m": 1.9977482636820282e-07,
+        "fixture_height_m": 0.05924135999997756,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": -8.502971818139864e-11,
+        "held": false
+      },
+      "released_to_table": true
+    },
+    {
+      "shape": "wedge",
+      "offset_mm": [
+        0.0,
+        1.0
+      ],
+      "held_entire_2s": false,
+      "max_rise_mm": 3.4000188187078586,
+      "minimum_hold_rise_mm": 0.00019977482516257,
+      "end_hold": {
+        "time": 7.15,
+        "shape": "wedge",
+        "block_height_m": 1.997748274567418e-07,
+        "fixture_height_m": 0.05924135999999977,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": 23.508396533123925,
+        "held": false
+      },
+      "end_release": {
+        "time": 8.55,
+        "shape": "wedge",
+        "block_height_m": 1.9977482700658106e-07,
+        "fixture_height_m": 0.05924135999997756,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": -8.502986659552593e-11,
+        "held": false
+      },
+      "released_to_table": true
+    },
+    {
+      "shape": "wedge",
+      "offset_mm": [
+        0.0,
+        -1.0
+      ],
+      "held_entire_2s": false,
+      "max_rise_mm": 3.4000188187078346,
+      "minimum_hold_rise_mm": 0.00019977482514869221,
+      "end_hold": {
+        "time": 7.15,
+        "shape": "wedge",
+        "block_height_m": 1.9977482762414261e-07,
+        "fixture_height_m": 0.05924135999999977,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": 23.508396533124024,
+        "held": false
+      },
+      "end_release": {
+        "time": 8.55,
+        "shape": "wedge",
+        "block_height_m": 1.9977482714535894e-07,
+        "fixture_height_m": 0.05924135999997756,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": -8.503784901971805e-11,
+        "held": false
+      },
+      "released_to_table": true
+    },
+    {
+      "shape": "hex_prism",
+      "offset_mm": [
+        0.0,
+        0.0
+      ],
+      "held_entire_2s": false,
+      "max_rise_mm": 9.911466031892214,
+      "minimum_hold_rise_mm": 0.00019990238505490643,
+      "end_hold": {
+        "time": 7.15,
+        "shape": "hex_prism",
+        "block_height_m": 2.0031328973671436e-07,
+        "fixture_height_m": 0.05924135999999977,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": 23.508396533124028,
+        "held": false
+      },
+      "end_release": {
+        "time": 8.55,
+        "shape": "hex_prism",
+        "block_height_m": 2.000954099547897e-07,
+        "fixture_height_m": 0.05924135999997756,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": -8.502987775240496e-11,
+        "held": false
+      },
+      "released_to_table": true
+    },
+    {
+      "shape": "hex_prism",
+      "offset_mm": [
+        1.0,
+        0.0
+      ],
+      "held_entire_2s": false,
+      "max_rise_mm": 6.125620258127852,
+      "minimum_hold_rise_mm": 0.00019990238505143698,
+      "end_hold": {
+        "time": 7.15,
+        "shape": "hex_prism",
+        "block_height_m": 1.9990238520235792e-07,
+        "fixture_height_m": 0.05924135999999977,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": 23.508396533123996,
+        "held": false
+      },
+      "end_release": {
+        "time": 8.55,
+        "shape": "hex_prism",
+        "block_height_m": 2.0004541769098882e-07,
+        "fixture_height_m": 0.05924135999997756,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": -8.502987775240496e-11,
+        "held": false
+      },
+      "released_to_table": true
+    },
+    {
+      "shape": "hex_prism",
+      "offset_mm": [
+        -1.0,
+        0.0
+      ],
+      "held_entire_2s": false,
+      "max_rise_mm": 5.81695303533558,
+      "minimum_hold_rise_mm": -1.3366089975740247,
+      "end_hold": {
+        "time": 7.15,
+        "shape": "hex_prism",
+        "block_height_m": -0.0013366089975740247,
+        "fixture_height_m": 0.05924135999999977,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": 23.50839653312398,
+        "held": false
+      },
+      "end_release": {
+        "time": 8.55,
+        "shape": "hex_prism",
+        "block_height_m": -0.0013366089975740247,
+        "fixture_height_m": 0.05924135999997756,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": -8.502971818139864e-11,
+        "held": false
+      },
+      "released_to_table": true
+    },
+    {
+      "shape": "hex_prism",
+      "offset_mm": [
+        0.0,
+        1.0
+      ],
+      "held_entire_2s": false,
+      "max_rise_mm": 9.911466031880751,
+      "minimum_hold_rise_mm": 0.00019990238504796753,
+      "end_hold": {
+        "time": 7.15,
+        "shape": "hex_prism",
+        "block_height_m": 2.0031328971589768e-07,
+        "fixture_height_m": 0.05924135999999977,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": 23.508396533124177,
+        "held": false
+      },
+      "end_release": {
+        "time": 8.55,
+        "shape": "hex_prism",
+        "block_height_m": 2.0009540995305497e-07,
+        "fixture_height_m": 0.05924135999997756,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": -8.502986659546824e-11,
+        "held": false
+      },
+      "released_to_table": true
+    },
+    {
+      "shape": "hex_prism",
+      "offset_mm": [
+        0.0,
+        -1.0
+      ],
+      "held_entire_2s": false,
+      "max_rise_mm": 9.911466031887766,
+      "minimum_hold_rise_mm": 0.00019990238504796753,
+      "end_hold": {
+        "time": 7.15,
+        "shape": "hex_prism",
+        "block_height_m": 2.003132897245713e-07,
+        "fixture_height_m": 0.05924135999999977,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": 23.50839653312384,
+        "held": false
+      },
+      "end_release": {
+        "time": 8.55,
+        "shape": "hex_prism",
+        "block_height_m": 2.0009540994264663e-07,
+        "fixture_height_m": 0.05924135999997756,
+        "pad_contact_force_N": 0.0,
+        "pads_touching": 0,
+        "jaw_angle_deg": -8.502987775237465e-11,
+        "held": false
+      },
+      "released_to_table": true
+    }
+  ]
+}

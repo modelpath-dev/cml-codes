@@ -1,7 +1,7 @@
 export const profile = {
   name: "Chandan Kumar",
   role: "AI/ML Engineer",
-  tagline: "Ship models, not just notebooks.",
+  tagline: "Building Voice AI @ OSVI.ai, Exploring Physical AI & robotics | Previously @ ISRO | Open source & local AI",
   bio: "I build production AI systems across large language models, retrieval pipelines, and computer-vision tooling that move from notebooks to real users. Currently focused on LLM fine-tuning, RAG, and multimodal perception.",
   location: "Bengaluru, IN",
   email: "cml.codes@gmail.com",
@@ -116,19 +116,19 @@ export const projects: Project[] = [
     tag: "Computer Vision · Identity",
     year: "2025",
     description:
-      "Face verification pipeline that compares faces across images, PDFs, and Excel documents. RetinaFace detection with quality filtering and automatic rotation handling, ArcFace embeddings via DeepFace, and cosine-similarity matching with configurable thresholds — producing detailed reports with per-document confidence scores.",
+      "In production at a fintech startup, matching faces across Aadhaar, PAN, voter ID, and application forms, including small, blurry, and unclear images. RetinaFace detection, rotation handling, and ArcFace embeddings support document-to-document comparison with configurable distance thresholds.",
     stack: ["Python", "DeepFace", "ArcFace", "RetinaFace", "OpenCV"],
     link: "https://github.com/modelpath-dev/Facematch",
     accent: "from-[#5C7561] to-[#8FA890]",
   },
   {
-    title: "Vocat",
-    tag: "Voice AI · Real-time",
-    year: "2025",
+    title: "Distill",
+    tag: "Local AI · Task-specific models",
+    year: "2026",
     description:
-      "Real-time voice interview agent. Google-Meet-style UI with WebRTC audio, Whisper STT, GPT-4o reasoning, and ElevenLabs TTS. Streaming responses with VAD-based turn-taking for natural conversational latency.",
-    stack: ["React", "Python", "Whisper", "ElevenLabs"],
-    link: "https://github.com/modelpath-dev/Vocat",
+      "Captures repeated cloud-model tasks through a local proxy, scrubs secrets, and trains task-specific LoRA adapters on Apple Silicon. Held-out evaluation, explicit approval, and rollback keep local model adoption measurable and reversible.",
+    stack: ["Python", "MLX", "LoRA", "SQLite"],
+    link: "https://github.com/modelpath-dev/Distill",
     accent: "from-[#B45309] to-[#F59E0B]",
   },
   {
