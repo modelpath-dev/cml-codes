@@ -1,7 +1,7 @@
 export const profile = {
   name: "Chandan Kumar",
   role: "AI/ML Engineer",
-  tagline: "Ship models, not just notebooks.",
+  tagline: "Building Voice AI @ OSVI.ai, Exploring Physical AI & robotics | Previously @ ISRO | Open source & local AI",
   bio: "I build production AI systems across large language models, retrieval pipelines, and computer-vision tooling that move from notebooks to real users. Currently focused on LLM fine-tuning, RAG, and multimodal perception.",
   location: "Bengaluru, IN",
   email: "cml.codes@gmail.com",

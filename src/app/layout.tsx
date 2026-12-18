@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Instrument_Serif } from "next/font/google";
 import "./globals.css";
+import SiteNav from "@/components/journal/SiteNav";
+import SiteFooter from "@/components/journal/SiteFooter";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -49,7 +51,14 @@ export default function RootLayout({
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
-      <body className="min-h-full bg-background text-foreground">{children}</body>
+      <body className="min-h-full bg-background text-foreground">
+        <a href="#main-content" className="skip-link">
+          Skip to content
+        </a>
+        <SiteNav />
+        <div id="main-content">{children}</div>
+        <SiteFooter />
+      </body>
     </html>
   );
 }
