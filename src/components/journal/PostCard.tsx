@@ -8,7 +8,7 @@ export default function PostCard({ post }: { post: JournalPost }) {
     <article className="post-card">
       {post.image && (
         <Link href={post.href} className="post-card-image" aria-label={`Read ${post.title}`}>
-          <Image {...post.image} sizes="(max-width: 760px) 100vw, 560px" />
+          <Image {...post.image} sizes="(max-width: 760px) 33vw, 430px" />
         </Link>
       )}
       <div className="post-card-body">

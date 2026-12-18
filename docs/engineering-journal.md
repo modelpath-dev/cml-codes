@@ -85,7 +85,7 @@ Theme verification: the blog index and all four software projects select the exp
 
 ## Dates and uniform cards
 
-The blog index uses one equal-size card component for all five posts, in a two-column desktop grid and a single column on mobile. Images use equal-size slots with `object-fit: contain`, preserving every image edge and the existing theme variants. The shared registry sorts newest first, so series archives follow the same chronology.
+The blog index uses one equal-size card component for all five posts, in a single column of horizontal cards, with the image on the left and text on the right. Images use equal-size slots with `object-fit: contain`, preserving every image edge and the existing theme variants. The shared registry sorts newest first, so series archives follow the same chronology.
 
 Project dates come from GitHub's repository `created_at` field, using its UTC calendar date (queried 18 December 2026):
 
@@ -98,7 +98,11 @@ Project dates come from GitHub's repository `created_at` field, using its UTC ca
 
 The owner explicitly dated the robotics post yesterday: 17 December 2026. Its linked build notes use the same date, including article metadata. These display dates represent project chronology; the report's inspection date remains 18 December 2026.
 
-Validation: the production build and TypeScript pass. All five cards measure 546 × 607.44 px on desktop and 265 × 560.06 px at 320 px viewport width; media slots are equal within each viewport, with no horizontal overflow. Date order and robotics metadata are verified against the rendered HTML.
+Validation: the production build and TypeScript pass. All five cards measure 1120 × 260 px on desktop and 265 × 190 px at 320 px viewport width; media slots are equal within each viewport, with no horizontal overflow. Date order and robotics metadata are verified against the rendered HTML.
 
 - [Uniform cards, dark](screenshots/cards-by-date-dark.png)
 - [Uniform cards, light](screenshots/cards-by-date-light.png)
+
+The final card layout is horizontal at every viewport. On small phones the excerpt is omitted from the index card to keep the title, date, and article link readable; the full article remains unchanged. Images remain contained in their left-hand slots.
+
+[Current horizontal cards](screenshots/horizontal-cards.png). Production build and 320 px horizontal layout verified after the layout correction.
