@@ -86,7 +86,7 @@ export const metadata: Metadata = {
     description:
       "The hardware reference behind a small voice-gripper experiment.",
     images: [`${asset}/detailed-preview.png`],
-    publishedTime: "2026-12-18T00:00:00+05:30",
+    publishedTime: "2026-12-17T00:00:00+05:30",
     authors: ["Chandan Kumar"],
   },
 };

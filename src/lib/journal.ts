@@ -67,8 +67,8 @@ const gripperPosts = [
     title: "One gripper. Six shapes.",
     series: "robotics",
     kind: "Experiment",
-    date: "2026-12-18",
-    dateLabel: "18 December 2026",
+    date: "2026-12-17",
+    dateLabel: "17 December 2026",
     excerpt:
       "A voice-operated gripper in MuJoCo. I changed the object geometry, kept the controller fixed, and tested which shapes stayed in its grasp.",
     lead: "A small experiment at the boundary between voice software and physical control. What changes when the command stays the same, but the object does not?",
@@ -85,8 +85,8 @@ const gripperPosts = [
     title: "From simulation to a workbench",
     series: "robotics",
     kind: "Build notes",
-    date: "2026-12-18",
-    dateLabel: "18 December 2026",
+    date: "2026-12-17",
+    dateLabel: "17 December 2026",
     excerpt:
       "Candidate parts, wiring, calibration, and the measurements needed before this gripper can become a physical build.",
     lead: "The candidate parts, connections, and calibration steps for a physical voice gripper. A build reference with its unfinished work made explicit.",
@@ -96,28 +96,28 @@ const gripperPosts = [
 const projectPosts = [
   {
     slug: "distill", href: "/blog/distill", title: "Distill: learning the tasks I repeat.",
-    series: "local-ai", kind: "Project report", date: "2026-12-18", dateLabel: "18 December 2026",
+    series: "local-ai", kind: "Project report", date: "2026-12-05", dateLabel: "5 December 2026",
     excerpt: "From captured API requests to a local LoRA adapter: collecting examples, evaluating on held-out inputs, and deciding when to use the result.",
     lead: "A local proxy that turns repeated cloud-model tasks into training examples for a smaller model on Apple Silicon. The useful question is whether that model can do one task reliably.",
     image: { src: "/work/distill-demo.png", alt: "Distill repository illustration of a synthetic capture with a redacted secret", width: 1600, height: 1000 },
   },
   {
     slug: "shieldprompt", href: "/blog/shieldprompt", title: "ShieldPrompt: mask, send, restore.",
-    series: "open-source", kind: "Engineering note", date: "2026-12-18", dateLabel: "18 December 2026",
+    series: "open-source", kind: "Engineering note", date: "2026-04-09", dateLabel: "9 April 2026",
     excerpt: "Keeping sensitive values local while an LLM works with placeholders. A look at detection, the in-memory vault, and where masking must happen.",
     lead: "A Python library for detecting sensitive text, replacing it with stable placeholders, and restoring those values locally after a response.",
     image: { src: "/work/shieldprompt-demo.png", alt: "ShieldPrompt synthetic email masking and restoration example", width: 1600, height: 1000 },
   },
   {
     slug: "facematch", href: "/blog/facematch", title: "Facematch: faces inside documents.",
-    series: "ml-systems", kind: "Project report", date: "2026-12-18", dateLabel: "18 December 2026",
+    series: "ml-systems", kind: "Project report", date: "2025-12-02", dateLabel: "2 December 2025",
     excerpt: "A production face-matching pipeline at a fintech startup, working across Aadhaar, PAN, voter ID, and application forms with small or degraded photographs.",
     lead: "Identity documents rarely arrive as clean portraits. Facematch extracts faces from document images and compares their embeddings, with rotation handling and quality checks before matching.",
     image: { src: "/work/facematch-source.png", alt: "Facematch public FaceAnalyzer source on GitHub", width: 1280, height: 800 },
   },
   {
     slug: "bitwiser-1q1", href: "/blog/bitwiser-1q1", title: "BitWiser-1q1: how small can a model go?",
-    series: "local-ai", kind: "Project report", date: "2026-12-18", dateLabel: "18 December 2026",
+    series: "local-ai", kind: "Project report", date: "2026-05-10", dateLabel: "10 May 2026",
     excerpt: "A local workbench for calibrated GGUF quantization and side-by-side inference. Smaller weights are useful only if the resulting model still does the job.",
     lead: "BitWiser brings model discovery, importance-matrix calibration, quantization, and comparison into one local application built around llama.cpp.",
     image: { src: "/work/bitwiser-3.png", alt: "BitWiser side-by-side playground comparing Q4_K_M and IQ1_S model outputs", width: 2940, height: 1664 },
@@ -125,7 +125,10 @@ const projectPosts = [
 ] as const satisfies readonly JournalPost[];
 
 // Build notes belong to the gripper project, rather than a second experiment listing.
-export const journalPosts = [...projectPosts, gripperPosts[0]];
+// Project dates use GitHub repository creation dates (UTC); robotics is owner-dated.
+export const journalPosts = [...projectPosts, gripperPosts[0]].sort(
+  (a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug),
+);
 const allPosts = [...journalPosts, gripperPosts[1]];
 
 export function seriesFor(slug: SeriesSlug) {

@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     description:
       "A contact-physics experiment in MuJoCo, with methods, results, and source files.",
     images: [`${asset}/shape-comparison.png`],
-    publishedTime: "2026-12-18T00:00:00+05:30",
+    publishedTime: "2026-12-17T00:00:00+05:30",
     authors: ["Chandan Kumar"],
   },
 };

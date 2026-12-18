@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
-import Image from "@/components/journal/ThemedImage";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight } from "lucide-react";
-import PostRow from "@/components/journal/PostRow";
-import { journalPosts, journalSeries, seriesFor } from "@/lib/journal";
+import { ArrowUpRight } from "lucide-react";
+import PostCard from "@/components/journal/PostCard";
+import { journalPosts, journalSeries } from "@/lib/journal";
 
 export const metadata: Metadata = {
   title: "Blog — Chandan Kumar",
@@ -13,7 +12,6 @@ export const metadata: Metadata = {
 };
 
 export default function BlogPage() {
-  const [featured, ...otherPosts] = journalPosts;
   return (
     <main className="site-width blog-page">
       <header className="blog-heading">
@@ -36,34 +34,9 @@ export default function BlogPage() {
           </Link>
         ))}
       </nav>
-      <section id="latest" aria-label="Latest writing">
-        <article className="featured-post">
-          <Link
-            href={featured.href}
-            className="featured-image"
-            aria-label={`Read ${featured.title}`}
-          >
-            <Image {...featured.image} priority sizes="(max-width: 900px) 100vw, 600px" />
-          </Link>
-          <div className="featured-copy">
-            <div className="post-meta">
-              <Link href={`/blog/series/${featured.series}`}>
-                {seriesFor(featured.series).title}
-              </Link>
-              <span>{featured.kind}</span>
-              <time dateTime={featured.date}>{featured.dateLabel}</time>
-            </div>
-            <h2>
-              <Link href={featured.href}>{featured.title}</Link>
-            </h2>
-            <p>{featured.excerpt}</p>
-            <Link className="text-link" href={featured.href}>
-              Read the article <ArrowRight size={16} aria-hidden />
-            </Link>
-          </div>
-        </article>
-        {otherPosts.map((post) => (
-          <PostRow key={post.slug} post={post} />
+      <section id="latest" className="post-grid" aria-label="Posts, newest first">
+        {journalPosts.map((post) => (
+          <PostCard key={post.slug} post={post} />
         ))}
       </section>
       <section className="series-section" aria-labelledby="series-title">

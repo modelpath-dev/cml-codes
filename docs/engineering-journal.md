@@ -82,3 +82,23 @@ Theme verification: the blog index and all four software projects select the exp
 - [Light blog](screenshots/theme-blog-light.png)
 - [Dark source screenshot](screenshots/theme-facematch-dark.png)
 - [Light source screenshot](screenshots/theme-facematch-light.png)
+
+## Dates and uniform cards
+
+The blog index uses one equal-size card component for all five posts, in a two-column desktop grid and a single column on mobile. Images use equal-size slots with `object-fit: contain`, preserving every image edge and the existing theme variants. The shared registry sorts newest first, so series archives follow the same chronology.
+
+Project dates come from GitHub's repository `created_at` field, using its UTC calendar date (queried 18 December 2026):
+
+| Project | GitHub created_at | Display date |
+| --- | --- | --- |
+| Distill | 2026-12-05T09:49:30Z | 5 December 2026 |
+| BitWiser-1q1 | 2026-05-10T13:22:47Z | 10 May 2026 |
+| ShieldPrompt | 2026-04-09T13:57:07Z | 9 April 2026 |
+| Facematch | 2025-12-02T20:21:30Z | 2 December 2025 |
+
+The owner explicitly dated the robotics post yesterday: 17 December 2026. Its linked build notes use the same date, including article metadata. These display dates represent project chronology; the report's inspection date remains 18 December 2026.
+
+Validation: the production build and TypeScript pass. All five cards measure 546 × 607.44 px on desktop and 265 × 560.06 px at 320 px viewport width; media slots are equal within each viewport, with no horizontal overflow. Date order and robotics metadata are verified against the rendered HTML.
+
+- [Uniform cards, dark](screenshots/cards-by-date-dark.png)
+- [Uniform cards, light](screenshots/cards-by-date-light.png)
