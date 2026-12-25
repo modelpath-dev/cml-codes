@@ -20,6 +20,7 @@ export const experience = [
     url: "https://osvi.ai",
     role: "Founding AI Engineer",
     period: "Aug 2026 to Present",
+    location: "Onsite · Bengaluru",
     bullets: [
       "Building the core of OSVI's real-time voice AI platform: the agent engine that runs every call, from speech recognition and LLM reasoning to speech synthesis and telephony.",
       "Built its voice-to-voice calling and speech stack, cutting response latency and keeping calls running through model outages.",
@@ -144,7 +145,7 @@ export const projects: Project[] = [
 ];
 
 export const about =
-  "Final-year CSE student at VIT Vellore, with internships at ISRO, IIT Ropar, IIT Bombay, and AI startups. I obsess over the path from notebook to deployed system: latency, model size, retrieval quality, and the boring infra glue that makes models actually useful. I also send fixes upstream to the open-source ML stack I build on.";
+  "I graduated from VIT Vellore in 2026 with a B.Tech in Computer Science and Engineering. I interned at ISRO, IIT Ropar, IIT Bombay, and AI startups. I obsess over the path from notebook to deployed system: latency, model size, retrieval quality, and the boring infra glue that makes models actually useful. I also send fixes upstream to the open-source ML stack I build on.";
 
 export const skillGroups = [
   {
@@ -206,7 +207,7 @@ export const publications = [
 export const education = [
   {
     school: "VIT Vellore",
-    degree: "Computer Science and Engineering",
-    period: "Final year",
+    degree: "B.Tech in Computer Science and Engineering",
+    period: "2022–2026",
   },
 ];
