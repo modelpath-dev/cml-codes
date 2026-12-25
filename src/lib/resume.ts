@@ -32,7 +32,7 @@ export const resume = {
       org: "OSVI.ai",
       url: "https://osvi.ai",
       role: "Founding AI Engineer",
-      location: "",
+      location: "Bengaluru, Onsite",
       period: "Aug 2026 - Present",
       points: [
         "Building the core agent engine behind every call on OSVI's voice AI platform: ASR, LLM reasoning, TTS and telephony.",

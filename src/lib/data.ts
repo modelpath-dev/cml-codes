@@ -2,7 +2,7 @@ export const profile = {
   name: "Chandan Kumar",
   role: "AI/ML Engineer",
   tagline: "Building Voice AI @ OSVI.ai, Exploring Physical AI & robotics | Previously @ ISRO | Open source & local AI",
-  bio: "I build production AI systems across large language models, retrieval pipelines, and computer-vision tooling that move from notebooks to real users. Currently focused on LLM fine-tuning, RAG, and multimodal perception.",
+  bio: "I'm a founding AI engineer at OSVI.ai. I work on speculative speech synthesis to shorten the pause before a voice agent replies. I'm also building a self-improving RAG system that lets voice and chat agents reuse answers from support conversations after human review.",
   location: "Bengaluru, IN",
   email: "cml.codes@gmail.com",
   socials: {
@@ -20,6 +20,7 @@ export const experience = [
     url: "https://osvi.ai",
     role: "Founding AI Engineer",
     period: "Aug 2026 to Present",
+    location: "Onsite · Bengaluru",
     bullets: [
       "Building the core of OSVI's real-time voice AI platform: the agent engine that runs every call, from speech recognition and LLM reasoning to speech synthesis and telephony.",
       "Built its voice-to-voice calling and speech stack, cutting response latency and keeping calls running through model outages.",
@@ -144,7 +145,7 @@ export const projects: Project[] = [
 ];
 
 export const about =
-  "Final-year CSE student at VIT Vellore, with internships at ISRO, IIT Ropar, IIT Bombay, and AI startups. I obsess over the path from notebook to deployed system: latency, model size, retrieval quality, and the boring infra glue that makes models actually useful. I also send fixes upstream to the open-source ML stack I build on.";
+  "In 2026, I earned my B.Tech in Computer Science and Engineering from Vellore Institute of Technology, Vellore, India. I interned at ISRO, IIT Ropar, IIT Bombay, and AI startups. My open-source work includes contributions to ESPnet and DeepSpeed.";
 
 export const skillGroups = [
   {
@@ -205,8 +206,8 @@ export const publications = [
 
 export const education = [
   {
-    school: "VIT Vellore",
-    degree: "Computer Science and Engineering",
-    period: "Final year",
+    school: "Vellore Institute of Technology, Vellore, India",
+    degree: "B.Tech in Computer Science and Engineering",
+    period: "2022–2026",
   },
 ];
