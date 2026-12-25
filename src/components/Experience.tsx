@@ -45,7 +45,7 @@ export default function Experience() {
                     </h3>
                     <p className="font-mono text-sm">{job.role}</p>
                   </div>
-                  <div className="flex items-center gap-2 sm:flex-col sm:items-end">
+                  <div className="flex flex-wrap items-center gap-x-2 gap-y-1 sm:flex-col sm:items-end sm:gap-y-2">
                     <span className="text-sm text-muted">{job.period}</span>
                     {job.location && (
                       <span className="rounded border border-border px-1.5 py-0.5 font-mono text-[11px] font-semibold">

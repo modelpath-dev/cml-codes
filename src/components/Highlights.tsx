@@ -68,7 +68,7 @@ export function Education() {
             <h3 className="font-medium">{e.school}</h3>
             <p className="mt-0.5 font-mono text-sm text-muted">{e.degree}</p>
           </div>
-          <span className="text-sm text-muted">{e.period}</span>
+          <span className="shrink-0 text-sm text-muted">{e.period}</span>
         </article>
       ))}
     </Section>
